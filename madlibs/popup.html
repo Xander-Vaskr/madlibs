@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body { width: 150px; padding: 10px; font-family: sans-serif; }
+        .switch { position: relative; display: inline-block; width: 40px; height: 20px; }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 20px; }
+        input:checked + .slider { background-color: #007bff; }
+        .slider:before { position: absolute; content: ""; height: 16px; width: 16px; left: 2px; bottom: 2px; background-color: white; transition: .4s; border-radius: 50%; }
+        input:checked + .slider:before { transform: translateX(20px); }
+    </style>
+</head>
+<body>
+    <label>Madlibs Active:</label>
+    <label class="switch">
+        <input type="checkbox" id="power-check">
+        <span class="slider"></span>
+    </label>
+
+    <hr>
+
+    <div id="word-manager">
+        <input type="text" id="find-word" placeholder="Find word...">
+        <input type="text" id="replace-word" placeholder="Replace with...">
+        <button id="add-pair">Add</button>
+    </div>
+
+    <ul id="word-list" style="list-style: none; padding: 0; margin-top: 10px;">
+
+    </ul>
+
+    <div class="container">
+        <h2>Settings</h2>
+
+        <label>Choose Theme:</label>
+        <select id="themeSelect">
+        </select>
+
+        <hr>
+
+        <div id="parentalHeader" style="cursor: pointer; color: gray; font-size: 0.8em;">
+            🔒 Parental Controls (Double-click to unlock)
+        </div>
+
+        <div id="parentalControls" style="display: none; margin-top: 10px; border: 1px solid #ccc; padding: 10px;">
+            <label>
+                <input type="checkbox" id="censorToggle"> Enable Censor
+            </label>
+            <br><br>
+            <label>Censor Style:</label>
+            <select id="censorVisibility">
+                <option value="obvious">Obvious (Red)</option>
+                <option value="stars">Stars (****)</option>
+                <option value="discrete">Discrete (Seamless)</option>
+            </select>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

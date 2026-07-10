@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "My First Extension",
+  "version": "1.0",
+  "description": "A simple extension to change background colors.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "browser_specific_settings": {
+      "gecko": {
+        "id": "my-first-extension@example.com"
+      }
+    },
+  "content_scripts": [
+  {
+    "matches": ["<all_urls>"],
+    "css": ["madlibs.css"],
+    "js": ["madlibs.js", "pi.js"]
+  }
+],
+  "web_accessible_resources": [
+    {
+      "resources": ["themes.json", "censortheme.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

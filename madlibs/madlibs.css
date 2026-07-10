@@ -1,0 +1,30 @@
+/* yourapp.css */
+.madlib-highlight {
+    background-color: #007bff !important; /* Blue background */
+    color: #f0f0f0 !important;            /* Lighter text */
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Theme-created swaps (e.g., Soft Blue or Purple) */
+.theme-highlight {
+    background-color: #880808 !important; /* Blue background */
+    color: #f0f0f0 !important;            /* Lighter text */
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.censor-stealth {
+    background-color: transparent !important;
+    color: inherit !important;
+    font-weight: inherit !important;
+    padding: 0 !important;
+    border: none !important;
+    display: inline !important; /* Ensures it stays part of the text flow */
+    box-shadow: none !important;
+    text-decoration: none !important;
+}
